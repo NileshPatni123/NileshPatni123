@@ -48,7 +48,7 @@ Explore my repositories to discover my software development work, implementation
 - Learning software testing and deployment practices
 - Exploring open-source contributions
 
-## 🎯 ACHIEVEMENTS & LEADERSHIP
+## 🎯 Achievments & Leadership
 
 - Maintained an 8.82 CGPA in B.Tech Computer Engineering after direct second-year admission from a Diploma in IT.
 - Competitive Excellence: Secured First Runner-Up and Second Runner-Up positions in competitive events, demonstrating problem-solving abilities, determination and a strong competitive spirit.
@@ -57,11 +57,11 @@ Explore my repositories to discover my software development work, implementation
 - Social Responsibility & Animal Welfare: Contributed to community initiatives involving assistance to stray animals, environmental cleanliness and support for people in need.
 - Teamwork & Volunteer Engagement: Collaborated with fellow students and volunteers in organizing college activities and participating in community service initiatives.
 
-## 🚀 CERTIFICATIONS 
+## 🚀 Certification
 - Cloud Computing Course — CDAC; Cloud Computing Certification Course (6 months)
 - Applied AI Internship — CSRBOX Foundation, AICTE, IBM SkillsBuild
 
-## 🚀 EXPERIENCE/INTERNSHIPS
+## 🚀 Experience/Internships
 Digital Marketing Head & Graphic Designer (Internship) — Flying Stone Films (Production
 House)
 
